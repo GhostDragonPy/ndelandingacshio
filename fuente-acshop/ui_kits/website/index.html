@@ -5,6 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>ACShop — Agencia de IA en Paraguay</title>
   <link rel="stylesheet" href="kit.css">
+  <link rel="stylesheet" href="showcase.css">
+  <link rel="stylesheet" href="solutions.css">
 
   <script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
   <script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
@@ -21,12 +23,34 @@
   <script type="text/babel" src="HeroArt.jsx"></script>
   <script type="text/babel" src="Hero.jsx"></script>
   <script type="text/babel" src="LogoStrip.jsx"></script>
+  <script type="text/babel" src="SaasCard.jsx"></script>
+  <script type="text/babel" src="WebCard.jsx"></script>
+  <script type="text/babel" src="ProductShowcase.jsx"></script>
+  <script type="text/babel" src="SolutionSaasMock.jsx"></script>
+  <script type="text/babel" src="SolutionWebMock.jsx"></script>
+  <script type="text/babel" src="Solutions.jsx"></script>
   <script type="text/babel" src="Services.jsx"></script>
   <script type="text/babel" src="Method.jsx"></script>
   <script type="text/babel" src="CTASection.jsx"></script>
   <script type="text/babel" src="Footer.jsx"></script>
 
   <script type="text/babel">
+    function ProductShowcaseHost() {
+      const [tab, setTab] = React.useState("asistente");
+      React.useEffect(() => {
+        const h = (e) => setTab(e.detail);
+        window.addEventListener("acs-showcase", h);
+        return () => window.removeEventListener("acs-showcase", h);
+      }, []);
+      return (
+        <section className="acs-section" style={{ paddingTop: 0 }}>
+          <div className="container">
+            <ProductShowcase key={tab} defaultTab={tab} />
+          </div>
+        </section>
+      );
+    }
+
     function App() {
       const [active, setActive] = React.useState("servicios");
 
@@ -68,7 +92,14 @@
           <Nav active={active} onNavigate={navigate} />
           <Hero onCTA={cta} />
           <LogoStrip />
-          <Services onPick={(id) => cta("servicios")} />
+          <Services onPick={(id) => {
+            const map = { asistentes: "asistente", soporte: "asistente", embudos: "asistente",
+                          paneles: "saas", saas: "saas", web: "web" };
+            const next = map[id] || "asistente";
+            window.dispatchEvent(new CustomEvent("acs-showcase", { detail: next }));
+          }} />
+          <ProductShowcaseHost />
+          <Solutions onCTA={cta} />
           <Method />
           <CTASection onCTA={cta} />
           <Footer />

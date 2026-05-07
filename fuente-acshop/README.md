@@ -228,12 +228,24 @@ ACShop Design System/
         ├── Icon.jsx          ← curated Lucide icon set
         ├── Nav.jsx           ← sticky glass top nav
         ├── Hero.jsx          ← eyebrow + headline + CTAs + funnel art
-        ├── FunnelArt.jsx     ← decorative SVG particle funnel
+        ├── HeroArt.jsx       ← "producto en acción" stage (chat + notif + metrics)
+        ├── ChatCard.jsx      ← glassmorphic chat with typewriter AI reply
+        ├── NotifCard.jsx     ← floating lead notification
+        ├── MetricCard.jsx    ← live conversions widget
+        ├── SaasCard.jsx      ← mini-dashboard (KPIs, sparkline, tasks)
+        ├── WebCard.jsx       ← browser-frame preview with Lighthouse score
+        ├── ProductShowcase.jsx ← tabbed glass stage swapping the three cards
+        ├── showcase.css      ← styles for SaasCard / WebCard / Showcase
         ├── LogoStrip.jsx     ← trust strip
-        ├── Services.jsx      ← 4-card service grid
+        ├── Services.jsx      ← 6-card service grid
         ├── Method.jsx        ← 3-phase stepper
         ├── CTASection.jsx    ← closing CTA band
         └── Footer.jsx        ← brand + columns
+└── slides/                   ← sales pitch deck (10 slides, 16:9)
+    ├── README.md
+    ├── index.html            ← open to present
+    ├── deck.css              ← per-slide-type styles
+    └── deck-stage.js         ← presentation runtime
 ```
 
 The `preview/` cards populate the **Design System** tab — start there to scan tokens and components quickly.
