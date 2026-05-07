@@ -13,6 +13,8 @@ Core offering:
 - **Soporte 24/7 con IA** — round-the-clock AI support
 - **Paneles de rendimiento** — performance dashboards
 - **Automatización operativa** — ops automation
+- **Páginas web a medida** — conversion-focused marketing sites, wired to the funnels from day one
+- **SaaS a medida** — custom internal or customer-facing software, with AI integrated where it matters
 
 ACShop works in three phases:
 

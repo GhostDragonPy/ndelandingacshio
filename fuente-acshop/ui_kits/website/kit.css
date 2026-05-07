@@ -446,7 +446,9 @@ body {
 }
 
 /* ===== Service cards ===== */
-.acs-services { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+.acs-services { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+@media (max-width: 960px) { .acs-services { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 640px) { .acs-services { grid-template-columns: 1fr; } }
 .acs-service {
   background: rgba(15, 29, 54, 0.78);
   backdrop-filter: blur(18px);

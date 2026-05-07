@@ -1,5 +1,5 @@
 function Services({ onPick }) {
-  const { Bot, Funnel, Shield, BarChart, ArrowRight } = window.Icon;
+  const { Bot, Funnel, Shield, BarChart, Globe, Layers, ArrowRight } = window.Icon;
   const items = [
     {
       id: "asistentes",
@@ -25,6 +25,18 @@ function Services({ onPick }) {
       title: "Paneles de rendimiento",
       desc: "Conversión, tiempo de respuesta y ROI por canal. Decisiones con números, no con intuición.",
     },
+    {
+      id: "web",
+      icon: <Globe size={22} />,
+      title: "Páginas web a medida",
+      desc: "Sitios rápidos, optimizados para conversión y conectados a tus embudos desde el día uno.",
+    },
+    {
+      id: "saas",
+      icon: <Layers size={22} />,
+      title: "SaaS a medida",
+      desc: "Construimos el software interno o de cliente que tu operación necesita, con IA integrada.",
+    },
   ];
 
   return (
@@ -32,8 +44,8 @@ function Services({ onPick }) {
       <div className="container">
         <div className="acs-section-head">
           <div className="eye">Servicios</div>
-          <h2>IA que se nota en el resultado de ventas.</h2>
-          <p>Cuatro piezas que se montan rápido y trabajan juntas. Empezás por una y crecés.</p>
+          <h2>IA, web y software que mueven el resultado.</h2>
+          <p>Seis piezas que se montan rápido y trabajan juntas. Empezás por una y crecés.</p>
         </div>
         <div className="acs-services">
           {items.map((s) => (

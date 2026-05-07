@@ -7,7 +7,7 @@ A click-thru recreation of the ACShop landing page (`assets/website-hero-referen
 - `index.html` — interactive recreation: nav, hero, services grid, three-phase method, CTA section, footer. Hover the CTAs, click nav items, scroll.
 - `Nav.jsx` — sticky glass top navigation
 - `Hero.jsx` — eyebrow pill + headline + subhead + CTAs + trust line + 3D funnel artwork tile
-- `Services.jsx` — feature cards grid (Asistentes, Embudos, Soporte 24/7, Paneles)
+- `Services.jsx` — feature cards grid (Asistentes, Embudos, Soporte 24/7, Paneles, Páginas web, SaaS a medida)
 - `Method.jsx` — three-phase stepper (Diagnóstico, Implementación, Escalado)
 - `CTASection.jsx` — closing CTA band
 - `Footer.jsx` — brand + columns

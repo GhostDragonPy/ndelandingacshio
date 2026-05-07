@@ -1,6 +1,6 @@
 function Footer() {
   const cols = [
-    { h: "Producto", links: ["Asistentes", "Embudos omnicanal", "Soporte 24/7", "Paneles"] },
+    { h: "Producto", links: ["Asistentes", "Embudos omnicanal", "Soporte 24/7", "Paneles", "Páginas web", "SaaS a medida"] },
     { h: "Empresa",  links: ["Nosotros", "Casos", "Blog", "Contacto"] },
     { h: "Recursos", links: ["Diagnóstico gratis", "Guía PyME", "FAQ", "Soporte"] },
   ];
