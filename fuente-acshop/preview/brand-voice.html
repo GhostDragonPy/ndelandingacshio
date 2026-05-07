@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Voice & Tone</title>
+<link rel="stylesheet" href="_shell.css">
+<style>
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .col h4 { margin: 0 0 10px 0; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.14em; }
+  .yes h4 { color: #86efac; }
+  .no  h4 { color: #fca5a5; }
+  .ex {
+    padding: 12px 14px; border-radius: 12px;
+    font-size: 13px; line-height: 1.5; margin-bottom: 8px;
+  }
+  .yes .ex { background: rgba(74,222,128,0.06); border: 1px solid rgba(74,222,128,0.20); color: var(--fg-2); }
+  .no  .ex { background: rgba(248,113,113,0.06); border: 1px solid rgba(248,113,113,0.20); color: var(--fg-3); text-decoration: line-through; text-decoration-color: rgba(248,113,113,0.4); }
+  .ex strong { color: var(--brand-cyan); font-weight: 600; }
+  .glyph { font-family: var(--font-mono); font-size: 12px; opacity: 0.7; margin-right: 6px; }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="grid">
+    <div class="col yes">
+      <h4>✓ Decimos esto</h4>
+      <div class="ex">Respondemos los leads de WhatsApp en menos de <strong>60 segundos</strong>.</div>
+      <div class="ex">Tres fases. <strong>Diagnóstico</strong>, implementación, escalado.</div>
+      <div class="ex">Convertís más leads <strong>sin ampliar el equipo</strong>.</div>
+    </div>
+    <div class="col no">
+      <h4>✗ Evitamos esto</h4>
+      <div class="ex">¡Revolucioná tu negocio con IA de última generación! 🚀</div>
+      <div class="ex">Nuestra plataforma propietaria utiliza algoritmos avanzados…</div>
+      <div class="ex">Empezá YA tu transformación digital.</div>
+    </div>
+  </div>
+  <p style="font-size: 11px; color: var(--fg-4); margin: 14px 0 0 0; line-height: 1.5;">
+    Sentence case · second person ("tu negocio") · outcomes over features · sin emoji · números concretos.
+  </p>
+</div>
+</body></html>

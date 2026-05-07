@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Form Inputs</title>
+<link rel="stylesheet" href="_shell.css">
+<style>
+  .field { margin-bottom: 16px; }
+  .field:last-child { margin-bottom: 0; }
+  .field label { display: block; font-size: 12px; font-weight: 500; color: var(--fg-2); margin-bottom: 6px; letter-spacing: 0.01em; }
+  .input, .select, .textarea {
+    width: 100%; box-sizing: border-box;
+    background: rgba(15,29,54,0.78);
+    border: 1px solid var(--brand-border);
+    color: var(--fg-1);
+    padding: 11px 14px;
+    border-radius: 10px;
+    font-family: var(--font-sans); font-size: 14px;
+    transition: all 180ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .input:focus, .select:focus, .textarea:focus {
+    outline: none;
+    border-color: var(--brand-cyan);
+    box-shadow: 0 0 0 3px rgba(62,199,217,0.18);
+    background: rgba(15,29,54,0.95);
+  }
+  .input::placeholder { color: var(--fg-4); }
+  .row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .help { font-size: 11px; color: var(--fg-4); margin-top: 4px; }
+  .err  { color: #fca5a5; }
+
+  .err-input { border-color: rgba(248,113,113,0.55); }
+
+  .toggle { display: flex; align-items: center; gap: 12px; padding: 4px 0; }
+  .switch {
+    width: 36px; height: 20px; border-radius: 999px;
+    background: rgba(168,180,204,0.18); position: relative;
+    transition: all 220ms cubic-bezier(0.22,1,0.36,1);
+  }
+  .switch::after {
+    content: ""; position: absolute; left: 2px; top: 2px;
+    width: 16px; height: 16px; border-radius: 50%; background: #fff;
+    transition: inherit;
+  }
+  .switch.on { background: var(--brand-cyan); box-shadow: 0 0 14px rgba(62,199,217,0.45); }
+  .switch.on::after { left: 18px; }
+  .toggle-label { font-size: 13px; color: var(--fg-2); }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="row">
+    <div class="field">
+      <label>Nombre completo</label>
+      <input class="input" placeholder="María González" value="María González">
+    </div>
+    <div class="field">
+      <label>Email de trabajo</label>
+      <input class="input" placeholder="vos@empresa.com">
+    </div>
+  </div>
+  <div class="field">
+    <label>Mensaje</label>
+    <textarea class="textarea err-input" rows="3">Quiero automatizar la atención por WhatsApp.</textarea>
+    <div class="help err">Máx. 280 caracteres.</div>
+  </div>
+  <div class="row">
+    <div class="toggle"><div class="switch on"></div><span class="toggle-label">Soporte 24/7 activado</span></div>
+    <div class="toggle"><div class="switch"></div><span class="toggle-label">Notificaciones email</span></div>
+  </div>
+</div>
+</body></html>

@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Type — Display & Headings</title>
+<link rel="stylesheet" href="_shell.css">
+<style>
+  .stack > div { padding: 14px 0; border-bottom: 1px solid var(--brand-border); display: flex; align-items: baseline; gap: 16px; }
+  .stack > div:last-child { border-bottom: 0; }
+  .meta { font-family: var(--font-mono); font-size: 10.5px; color: var(--fg-4); flex: 0 0 110px; padding-top: 8px; align-self: flex-start; }
+  .specimen { color: var(--fg-1); letter-spacing: -0.02em; line-height: 1.05; flex: 1; }
+  .display { font-size: 56px; font-weight: 800; letter-spacing: -0.035em; }
+  .h1      { font-size: 40px; font-weight: 700; letter-spacing: -0.02em; }
+  .h2      { font-size: 30px; font-weight: 700; letter-spacing: -0.02em; }
+  .h3      { font-size: 22px; font-weight: 600; }
+  .h4      { font-size: 18px; font-weight: 600; }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="stack">
+    <div><span class="meta">display · 800</span><span class="specimen display">Automatizamos</span></div>
+    <div><span class="meta">h1 · 700</span>     <span class="specimen h1">Embudos inteligentes</span></div>
+    <div><span class="meta">h2 · 700</span>     <span class="specimen h2">Soporte 24/7 con IA</span></div>
+    <div><span class="meta">h3 · 600</span>     <span class="specimen h3">Tres fases simples</span></div>
+    <div><span class="meta">h4 · 600</span>     <span class="specimen h4">Diagnóstico inicial</span></div>
+  </div>
+</div>
+</body></html>

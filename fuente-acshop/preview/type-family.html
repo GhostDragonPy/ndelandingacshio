@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Type — Family & Weights</title>
+<link rel="stylesheet" href="_shell.css">
+<style>
+  .hero { font-size: 64px; font-weight: 800; letter-spacing: -0.035em; line-height: 0.95; }
+  .hero .accent { color: var(--brand-cyan); }
+  .meta { font-family: var(--font-mono); font-size: 11px; color: var(--fg-4); margin-top: 14px; }
+  .weights { display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; margin-top: 18px; padding-top: 18px; border-top: 1px solid var(--brand-border); }
+  .w { display: flex; flex-direction: column; gap: 2px; }
+  .w .gly { font-size: 32px; line-height: 1; letter-spacing: -0.02em; color: var(--fg-1); }
+  .w .lab { font-family: var(--font-mono); font-size: 10px; color: var(--fg-4); }
+</style>
+</head>
+<body>
+<div class="card glow">
+  <div class="hero">Inter <span class="accent">800</span></div>
+  <p class="meta">Inter — display, body, UI · JetBrains Mono — code · fallback: Geist, system-ui</p>
+  <div class="weights">
+    <div class="w"><span class="gly" style="font-weight:400">Aa</span><span class="lab">400 · regular</span></div>
+    <div class="w"><span class="gly" style="font-weight:500">Aa</span><span class="lab">500 · medium</span></div>
+    <div class="w"><span class="gly" style="font-weight:600">Aa</span><span class="lab">600 · semibold</span></div>
+    <div class="w"><span class="gly" style="font-weight:700">Aa</span><span class="lab">700 · bold</span></div>
+    <div class="w"><span class="gly" style="font-weight:800">Aa</span><span class="lab">800 · extrabold</span></div>
+  </div>
+</div>
+</body></html>

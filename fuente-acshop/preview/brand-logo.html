@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Logo</title>
+<link rel="stylesheet" href="_shell.css">
+<style>
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .tile { padding: 22px; border-radius: 18px; display: grid; place-items: center; min-height: 160px; position: relative; }
+  .light { background: #fff; }
+  .dark  { background: var(--brand-bg); border: 1px solid var(--brand-border); }
+  .tile img { max-width: 70%; height: auto; }
+  .tile .meta { position: absolute; bottom: 10px; left: 14px; font-family: var(--font-mono); font-size: 10px; color: var(--fg-4); }
+  .light .meta { color: #6f7d99; }
+  .wordmark { font-size: 36px; font-weight: 800; letter-spacing: -0.02em; }
+  .wordmark .ac { color: var(--brand-cyan); }
+  .wordmark .shop { color: #fff; }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="grid">
+    <div class="tile light">
+      <img src="../assets/acshop-logo-full.png" alt="ACShop logo">
+      <span class="meta">primary · light bg</span>
+    </div>
+    <div class="tile dark">
+      <div class="wordmark"><span class="ac">Ac</span><span class="shop">Shop</span></div>
+      <span class="meta">wordmark · dark bg</span>
+    </div>
+  </div>
+  <p style="font-size: 12px; color: var(--fg-3); margin: 14px 0 0 0; line-height: 1.55;">
+    Use the <strong style="color:var(--fg-1)">round badge</strong> at sizes ≥ 64px (about, footer, social, signatures). The <strong style="color:var(--fg-1)">flat wordmark</strong> is for nav and tight horizontal contexts. Never re-color the badge.
+  </p>
+</div>
+</body></html>

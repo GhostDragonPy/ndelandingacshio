@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Shadows & Glow</title>
+<link rel="stylesheet" href="_shell.css">
+<style>
+  body { padding-bottom: 40px; }
+  .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .row { display: contents; }
+  .tile { background: var(--bg-2); border: 1px solid var(--brand-border); border-radius: 18px; padding: 20px; min-height: 100px; display: flex; flex-direction: column; justify-content: space-between; }
+  .tile .n { font-size: 12px; font-weight: 600; color: var(--fg-1); }
+  .tile .v { font-family: var(--font-mono); font-size: 10px; color: var(--fg-4); }
+  .sm { box-shadow: 0 1px 2px rgba(0,0,0,0.4); }
+  .md { box-shadow: 0 4px 12px rgba(0,0,0,0.35), 0 1px 2px rgba(0,0,0,0.4); }
+  .lg { box-shadow: 0 16px 40px rgba(0,0,0,0.45), 0 2px 6px rgba(0,0,0,0.4); }
+  .gsm { box-shadow: 0 0 0 1px rgba(62,199,217,0.25), 0 4px 18px rgba(62,199,217,0.25); }
+  .gmd { box-shadow: 0 0 0 1px rgba(62,199,217,0.35), 0 8px 32px rgba(62,199,217,0.40); }
+  .glg { box-shadow: 0 0 0 1px rgba(62,199,217,0.45), 0 18px 60px rgba(62,199,217,0.55); }
+  h4 { margin: 0 0 10px 0; font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.14em; color: var(--fg-4); }
+</style>
+</head>
+<body>
+<div class="card">
+  <h4>Neutral elevation</h4>
+  <div class="grid">
+    <div class="tile sm"><span class="n">shadow-sm</span><span class="v">subtle, on-card</span></div>
+    <div class="tile md"><span class="n">shadow-md</span><span class="v">resting card</span></div>
+    <div class="tile lg"><span class="n">shadow-lg</span><span class="v">popovers, modals</span></div>
+  </div>
+  <h4 style="margin-top: 22px;">Cyan glow (interaction)</h4>
+  <div class="grid">
+    <div class="tile gsm"><span class="n">glow-sm</span><span class="v">primary CTA, focus</span></div>
+    <div class="tile gmd"><span class="n">glow-md</span><span class="v">hover, active item</span></div>
+    <div class="tile glg"><span class="n">glow-lg</span><span class="v">hero device, anchor</span></div>
+  </div>
+</div>
+</body></html>

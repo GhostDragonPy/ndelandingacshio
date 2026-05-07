@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Badges & Pills</title>
+<link rel="stylesheet" href="_shell.css">
+<style>
+  .row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; margin-bottom: 14px; }
+  .row:last-child { margin-bottom: 0; }
+  .lab { font-family: var(--font-mono); font-size: 10.5px; color: var(--fg-4); width: 100px; text-transform: uppercase; letter-spacing: 0.1em; }
+
+  .badge { display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; border-radius: 999px; font-size: 12px; font-weight: 500; line-height: 1; }
+  .badge .dot { width: 6px; height: 6px; border-radius: 50%; }
+
+  .b-cyan { background: rgba(62,199,217,0.10); color: #5fdfee; border: 1px solid rgba(62,199,217,0.35); }
+  .b-blue { background: rgba(74,126,199,0.14); color: #93b8ec; border: 1px solid rgba(74,126,199,0.35); }
+  .b-success { background: rgba(74,222,128,0.10); color: #86efac; border: 1px solid rgba(74,222,128,0.30); }
+  .b-warn { background: rgba(251,191,36,0.10); color: #fcd34d; border: 1px solid rgba(251,191,36,0.30); }
+  .b-danger { background: rgba(248,113,113,0.10); color: #fca5a5; border: 1px solid rgba(248,113,113,0.30); }
+  .b-neutral { background: rgba(168,180,204,0.08); color: var(--fg-3); border: 1px solid var(--brand-border); }
+
+  .eyebrow-pill {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 7px 14px;
+    border-radius: 999px;
+    background: rgba(62,199,217,0.06);
+    border: 1px solid rgba(62,199,217,0.30);
+    color: #5fdfee;
+    font-size: 13px;
+    font-weight: 500;
+  }
+  .eyebrow-pill .dot { width: 6px; height: 6px; border-radius: 50%; background: var(--brand-cyan); box-shadow: 0 0 10px var(--brand-cyan); }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="row">
+    <span class="lab">Status</span>
+    <span class="badge b-success"><span class="dot" style="background:#4ade80"></span>Activo</span>
+    <span class="badge b-warn"><span class="dot" style="background:#fbbf24"></span>En prueba</span>
+    <span class="badge b-danger"><span class="dot" style="background:#f87171"></span>Pausado</span>
+    <span class="badge b-neutral"><span class="dot" style="background:#6f7d99"></span>Borrador</span>
+  </div>
+  <div class="row">
+    <span class="lab">Brand</span>
+    <span class="badge b-cyan">IA aplicada</span>
+    <span class="badge b-blue">Fase 2 · Implementación</span>
+    <span class="badge b-cyan">Nuevo</span>
+  </div>
+  <div class="row">
+    <span class="lab">Eyebrow</span>
+    <span class="eyebrow-pill"><span class="dot"></span>Agencia IA en Paraguay para crecimiento real</span>
+  </div>
+</div>
+</body></html>

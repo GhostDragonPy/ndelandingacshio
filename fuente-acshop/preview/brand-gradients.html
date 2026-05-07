@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Brand Gradients</title>
+<link rel="stylesheet" href="_shell.css">
+<style>
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .tile { aspect-ratio: 2/1; border-radius: 16px; padding: 14px; position: relative; display: flex; flex-direction: column; justify-content: flex-end; border: 1px solid var(--brand-border); }
+  .tile .name { font-size: 12px; font-weight: 600; color: #fff; }
+  .tile .v    { font-family: var(--font-mono); font-size: 10px; color: rgba(255,255,255,0.7); }
+  .cta  { background: linear-gradient(135deg, #5fdfee 0%, #3ec7d9 45%, #4a7ec7 100%); }
+  .cta .name, .cta .v { color: #0a1628; }
+  .cta .v { color: rgba(10,22,40,0.65); }
+  .radial {
+    background:
+      radial-gradient(420px 240px at 18% 0%, rgba(62,199,217,0.30) 0%, transparent 60%),
+      radial-gradient(360px 220px at 100% 100%, rgba(74,126,199,0.45) 0%, transparent 65%),
+      var(--brand-bg);
+  }
+  .card-grad { background: linear-gradient(180deg, rgba(255,255,255,0.06) 0%, rgba(255,255,255,0) 100%), rgba(15,29,54,0.78); }
+  .divider {
+    background: var(--brand-bg);
+    display: grid; place-items: center;
+  }
+  .divider::after {
+    content: ""; position: absolute; left: 14px; right: 14px; top: 50%; height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(168,180,204,0.35), transparent);
+  }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="grid">
+    <div class="tile cta"><span class="name">CTA gradient</span><span class="v">--grad-cta</span></div>
+    <div class="tile radial"><span class="name">Hero radial</span><span class="v">--grad-bg-radial</span></div>
+    <div class="tile card-grad"><span class="name">Card top-light</span><span class="v">--grad-card</span></div>
+    <div class="tile divider"><span class="name" style="position:relative; background: var(--brand-bg); padding: 0 12px;">Section divider</span><span class="v" style="position:absolute; bottom: 12px; left: 14px;">--grad-divider</span></div>
+  </div>
+</div>
+</body></html>

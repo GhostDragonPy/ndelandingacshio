@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Brand Palette</title>
+<link rel="stylesheet" href="_shell.css">
+<style>
+  .swatches { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+  .sw {
+    aspect-ratio: 1.6 / 1;
+    border-radius: 14px;
+    padding: 14px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    border: 1px solid rgba(255,255,255,0.06);
+    box-shadow: var(--shadow-sm);
+  }
+  .sw .name { font-weight: 600; font-size: 13px; }
+  .sw .hex { font-family: var(--font-mono); font-size: 11px; opacity: 0.85; }
+  .sw.bg     { background: var(--brand-bg);      color: #fff;            }
+  .sw.bgalt  { background: var(--brand-bg-alt);  color: #fff;            }
+  .sw.cyan   { background: var(--brand-cyan);    color: var(--brand-bg); }
+  .sw.blue   { background: var(--brand-blue);    color: var(--brand-bg); }
+  .sw.fg     { background: var(--fg-1);          color: var(--brand-bg); }
+  .sw.fgmute { background: var(--fg-3);          color: var(--brand-bg); }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="swatches">
+    <div class="sw bg">     <span class="name">Background</span>     <span class="hex">#0a1628</span></div>
+    <div class="sw bgalt">  <span class="name">Background alt</span> <span class="hex">#1a2b5c</span></div>
+    <div class="sw cyan">   <span class="name">Cyan / accent</span>  <span class="hex">#3ec7d9</span></div>
+    <div class="sw blue">   <span class="name">Blue / secondary</span><span class="hex">#4a7ec7</span></div>
+    <div class="sw fg">     <span class="name">Foreground</span>     <span class="hex">#ffffff</span></div>
+    <div class="sw fgmute"> <span class="name">Foreground muted</span><span class="hex">#a8b4cc</span></div>
+  </div>
+</div>
+</body></html>

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Motion & Easing</title>
+<link rel="stylesheet" href="_shell.css">
+<style>
+  body { padding: 20px 0; }
+  .stack > div { padding: 12px 0; border-bottom: 1px solid var(--brand-border); display: grid; grid-template-columns: 130px 1fr 90px; gap: 14px; align-items: center; }
+  .stack > div:last-child { border-bottom: 0; }
+  .name { font-family: var(--font-mono); font-size: 11.5px; color: var(--fg-2); }
+  .desc { font-size: 11.5px; color: var(--fg-4); }
+  .dur  { font-family: var(--font-mono); font-size: 11px; color: var(--brand-cyan); text-align: right; }
+
+  .track { position: relative; height: 24px; background: rgba(168,180,204,0.06); border-radius: 999px; overflow: hidden; }
+  .ball  { position: absolute; top: 4px; width: 16px; height: 16px; border-radius: 50%; background: var(--brand-cyan); box-shadow: 0 0 14px rgba(62,199,217,0.6); left: 0; }
+
+  @keyframes go-out    { 0%, 18% { left: 4px; } 82%, 100% { left: calc(100% - 20px); } }
+  @keyframes go-in-out { 0%, 18% { left: 4px; } 82%, 100% { left: calc(100% - 20px); } }
+  @keyframes go-spring { 0%, 18% { left: 4px; } 82%, 100% { left: calc(100% - 20px); } }
+
+  .b1 { animation: go-out    1.6s cubic-bezier(0.22, 1, 0.36, 1) infinite alternate; }
+  .b2 { animation: go-in-out 1.6s cubic-bezier(0.65, 0, 0.35, 1) infinite alternate; }
+  .b3 { animation: go-spring 1.6s cubic-bezier(0.34, 1.56, 0.64, 1) infinite alternate; }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="stack">
+    <div>
+      <span class="name">ease-out</span>
+      <div class="track"><div class="ball b1"></div></div>
+      <span class="dur">220 ms</span>
+    </div>
+    <div>
+      <span class="name">ease-in-out</span>
+      <div class="track"><div class="ball b2"></div></div>
+      <span class="dur">420 ms</span>
+    </div>
+    <div>
+      <span class="name">ease-spring</span>
+      <div class="track"><div class="ball b3"></div></div>
+      <span class="dur">700 ms</span>
+    </div>
+  </div>
+  <p style="font-size: 11px; color: var(--fg-4); margin: 16px 0 0 0; line-height: 1.5;">
+    <strong style="color:var(--fg-2)">ease-out</strong> default · <strong style="color:var(--fg-2)">ease-in-out</strong> for layout shifts · <strong style="color:var(--fg-2)">ease-spring</strong> reserved for hero/decorative motion only.
+  </p>
+</div>
+</body></html>

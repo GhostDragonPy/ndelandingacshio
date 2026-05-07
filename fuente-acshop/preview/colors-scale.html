@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Surface Scale</title>
+<link rel="stylesheet" href="_shell.css">
+<style>
+  .scale { display: grid; grid-template-columns: repeat(5, 1fr); gap: 0; border-radius: 14px; overflow: hidden; border: 1px solid var(--brand-border); }
+  .step { aspect-ratio: 1 / 1.1; padding: 12px; display: flex; flex-direction: column; justify-content: space-between; }
+  .step .n { font-family: var(--font-mono); font-size: 11px; color: var(--fg-3); }
+  .step .h { font-family: var(--font-mono); font-size: 11px; color: var(--fg-3); }
+  .s0 { background: var(--brand-bg-deep); }
+  .s1 { background: var(--brand-bg); }
+  .s2 { background: var(--brand-bg-elevated); }
+  .s3 { background: #16264a; }
+  .s4 { background: var(--brand-bg-alt); }
+  .grp { display: grid; gap: 10px; margin-top: 18px; grid-template-columns: 1fr 1fr; }
+  .fg-stack > div { padding: 8px 0; border-bottom: 1px solid var(--brand-border); display: flex; justify-content: space-between; align-items: baseline; }
+  .fg-stack > div:last-child { border-bottom: 0; }
+  .fg-stack .swatch { font-weight: 500; font-size: 14px; }
+  .fg-stack .meta { font-family: var(--font-mono); font-size: 11px; color: var(--fg-4); }
+  .f1 { color: var(--fg-1); } .f2 { color: var(--fg-2); } .f3 { color: var(--fg-3); } .f4 { color: var(--fg-4); } .f5 { color: var(--fg-5); }
+</style>
+</head>
+<body>
+<div class="card">
+  <p class="label">Surface scale (bg-0 → bg-4)</p>
+  <div class="scale">
+    <div class="step s0"><span class="n">bg-0</span><span class="h">#060f1c</span></div>
+    <div class="step s1"><span class="n">bg-1</span><span class="h">#0a1628</span></div>
+    <div class="step s2"><span class="n">bg-2</span><span class="h">#0f1d36</span></div>
+    <div class="step s3"><span class="n">bg-3</span><span class="h">#16264a</span></div>
+    <div class="step s4"><span class="n">bg-4</span><span class="h">#1a2b5c</span></div>
+  </div>
+
+  <div class="grp">
+    <div>
+      <p class="label">Foreground scale</p>
+      <div class="fg-stack">
+        <div><span class="swatch f1">Primary</span><span class="meta">fg-1 · #ffffff</span></div>
+        <div><span class="swatch f2">Near white</span><span class="meta">fg-2 · #d6deec</span></div>
+        <div><span class="swatch f3">Secondary</span><span class="meta">fg-3 · #a8b4cc</span></div>
+        <div><span class="swatch f4">Tertiary</span><span class="meta">fg-4 · #6f7d99</span></div>
+        <div><span class="swatch f5">Disabled</span><span class="meta">fg-5 · #475569</span></div>
+      </div>
+    </div>
+    <div>
+      <p class="label">Use</p>
+      <p style="font-size:13px; color: var(--fg-3); margin: 0; line-height:1.55;">
+        <strong style="color:var(--fg-1)">bg-1</strong> is the page default.
+        <strong style="color:var(--fg-1)">bg-2</strong> hosts cards;
+        <strong style="color:var(--fg-1)">bg-3</strong> their hover state.
+        <strong style="color:var(--fg-1)">bg-4</strong> is for prominent split sections.
+      </p>
+    </div>
+  </div>
+</div>
+</body></html>
